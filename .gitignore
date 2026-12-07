@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+recruiters.csv
+email_sent_history.csv
+customized_resume.docx
+customized_resume.pdf
+*.docx
+*.pdf
+analytics_report.html
+

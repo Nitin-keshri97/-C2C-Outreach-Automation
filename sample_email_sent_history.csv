@@ -1,0 +1,4 @@
+candidate_email,recruiter_email,timestamp,subject,message_id,status,reply_status,reply_timestamp,followup_sent,followup_message_id,followup_timestamp,followup_status
+alex.johnson@example.com,recruiter1@example.com,2026-11-28T08:00:00+00:00,Python Developer,<demo-original@example.com>,sent,unanswered,,no,,,
+alex.johnson@example.com,recruiter2@example.com,2026-12-01T08:00:00+00:00,Backend Developer,<demo-failed@example.com>,failed,,,,,,
+alex.johnson@example.com,recruiter3@example.com,2026-11-25T08:00:00+00:00,Django Developer,<demo-replied@example.com>,sent,replied,2026-11-26T09:00:00+00:00,yes,<demo-followup@example.com>,2026-12-02T09:00:00+00:00,sent

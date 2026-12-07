@@ -1,0 +1,9 @@
+recruiter_email,recruiter_name,company,title,location,contract_type,posted_at,source,description
+recruiter1@example.com,Sam Recruiter,Acme Tech,Python Developer,New York USA,C2C,2026-12-07T08:00:00+00:00,authorized_sample,Python backend role
+recruiter1@example.com,Sam Recruiter,Acme Tech,Python Developer,New York USA,C2C,2026-12-07T08:00:00+00:00,authorized_sample,Duplicate recruiter example
+recruiter2@example.com,Pat Recruiter,Other Co,Python Developer,London UK,C2C,2026-12-07T08:00:00+00:00,authorized_sample,Wrong location
+recruiter3@example.com,Lee Recruiter,Other Co,Java Developer,Texas USA,C2C,2026-12-07T08:00:00+00:00,authorized_sample,Mismatched role
+recruiter4@example.com,Kim Recruiter,Other Co,Python Developer,Texas USA,Full-Time,2026-12-07T08:00:00+00:00,authorized_sample,Full-time role
+recruiter5@example.com,Jo Recruiter,Other Co,Python Developer,Texas USA,C2C,2026-12-05T08:00:00+00:00,authorized_sample,Older than 24 hours
+recruiter6@example.com,Max Recruiter,Other Co,Python Developer,Texas USA,C2C,2026-12-07T08:00:00+00:00,authorized_sample,Bench marketing opportunity
+
